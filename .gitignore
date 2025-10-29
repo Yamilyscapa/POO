@@ -1,0 +1,20 @@
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+*.log
+*.tmp
+target/
+bin/
+build/
+out/
+# Eclipse/IntelliJ/VSCode project files
+.idea/
+*.iws
+*.ipr
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
